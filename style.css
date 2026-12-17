@@ -1,0 +1,14 @@
+:root{color-scheme:light;--bg:#fff;--ink:#111;--soft:#555;box-sizing:border-box;padding-top:env(safe-area-inset-top,0);padding-bottom:env(safe-area-inset-bottom,0)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 "STIX Two Text","Times New Roman",serif}
+main{max-width:42rem;margin:auto;padding:32px 20px 64px}
+h1{font-size:1.6rem;text-align:center;margin:0}
+p{margin:6px 0}.soft{text-align:center;font-style:italic;color:var(--soft)}
+nav{text-align:center;border-top:1px solid;border-bottom:1px solid;padding:6px 0;margin:18px 0;font-weight:700}
+.bar{display:flex;flex-wrap:wrap;gap:18px;margin:12px 0 4px}
+button{font:inherit;padding:2px 0;border:0;background:none;color:var(--ink);cursor:pointer;text-decoration:underline;text-underline-offset:3px}
+button[aria-pressed=true]{font-weight:700;text-decoration-thickness:2px}
+article{margin:28px 0;overflow-x:auto}
+h2{font-size:1rem;margin:0}
+summary{cursor:pointer;font-style:italic;color:var(--soft)}
+mjx-container{max-width:100%;overflow-x:auto;overflow-y:hidden}
