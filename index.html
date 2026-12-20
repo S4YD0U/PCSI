@@ -1,15 +1,29 @@
 <!doctype html>
-<html lang="fr"><head><meta charset="utf-8">
+<html lang="fr">
+<head>
+<meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Colles de maths PCSI</title>
-<link href="https://fonts.googleapis.com/css2?family=STIX+Two+Text:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css"></head><body><main>
+<title>Colles de maths, PCSI — Polynômes</title>
+<script>try{var t=localStorage.getItem('colles-pcsi-theme');if(t==='sombre'||t==='clair')document.documentElement.setAttribute('data-theme',t)}catch(e){}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=STIX+Two+Text:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+<div class="barre-haute">
+<button type="button" id="theme" class="theme" aria-pressed="false">Thème sombre</button>
+</div>
 <h1>Colles de maths, PCSI</h1>
-<nav>Chapitre : Polynômes</nav>
-<div class="bar" id="filtres"></div>
-<button id="tirage">Tirer une question au hasard</button>
-<div id="liste" aria-live="polite"></div>
+<p class="chapitre"><strong>Chapitre : Polynômes</strong></p>
+<div class="bar" id="filtres" role="group" aria-label="Filtrer les questions"></div>
+<div class="progression" id="progression" role="status" aria-live="polite" aria-atomic="true"></div>
+<button type="button" id="tirage">Tirer une question au hasard</button>
+<p id="annonce" class="sr-only" role="status" aria-live="polite"></p>
+<div id="liste"></div>
 </main>
 <script src="script.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-svg.js"></script>
-</body></html>
+</body>
+</html>
